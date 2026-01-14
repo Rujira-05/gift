@@ -49,7 +49,7 @@ html_code = """
 <body>
     <div class="container">
         <div class="gift-box" id="box" onclick="explodeHearts()">🎁</div>
-        <div class="message" id="text">สู้ๆ นะ! ✌️❤️</div>
+        <div class="message" id="text">คุณเก้าเป็นสก๊อย! ✌️❤️</div>
     </div>
 
     <script>
